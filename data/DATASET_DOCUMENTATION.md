@@ -27,3 +27,26 @@ The project will initially use a sample dataset for analysis and experimentation
 5. Expected Outcome
 
 The dataset will help identify developer productivity patterns, focus levels and factors affecting cognitive workload.
+6. Dataset Structure and Data Types
+
+Column Name| Data Type| Description
+Developer_ID| String| Unique developer identification
+Date| Date| Date of activity
+Focus_Time| Integer| Time spent on focused work
+Break_Time| Integer| Time spent taking breaks
+Task_Switches| Integer| Number of task changes
+Interruptions| Integer| Number of work interruptions
+Coding_Hours| Float| Total coding hours
+Cognitive_Load| Float| Level of mental workload
+Productivity_Score| Float| Developer productivity score
+
+7. Data Types
+
+- String: Text information.
+- Integer: Whole numbers.
+- Float: Decimal values.
+- Date: Activity date.
+
+8. Purpose of Data Structure
+
+This structure helps organize developer activity data for cleaning, analysis, and visualization.
